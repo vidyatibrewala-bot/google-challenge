@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraBridge | Community Impact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="background: #ffffff; color: #000000;">
+    <div id="app" style="display: flex; height: 100vh;">
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>AuraBridge</span>
+            </div>
+            <nav id="sidebar-nav">
+                <a href="#" class="nav-item active" data-view="dashboard">Dashboard</a>
+                <a href="#" class="nav-item" data-view="volunteers">Volunteers</a>
+                <a href="#" class="nav-item" data-view="reports">Data Reports</a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">NGO</div>
+                    <div class="user-info">
+                        <div style="font-weight: 700;">NGO Admin</div>
+                        <div style="font-size: 0.75rem; color: #64748b;">Global Aid</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content" style="background: #ffffff;">
+            <header class="top-bar">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                </div>
+                <button class="btn btn-primary" id="add-need-btn">+ New Report</button>
+            </header>
+
+            <div id="view-container">
+                <!-- Content will be injected here -->
+            </div>
+        </main>
+    </div>
+    
+    <div id="modal-container" class="hidden">
+        <!-- Modals injected here -->
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
